@@ -18,6 +18,7 @@ Every tool below lets students respond to a question in real time, but they are 
 | [Poll Everywhere](https://www.polleverywhere.com) | Audience-response system with a broad set of activity types, widely used in universities and large lectures. |
 | [AhaSlides](https://ahaslides.com) | Presentation builder with polls, quizzes, and a spinning wheel; participants join by code. |
 | [Wooclap](https://www.wooclap.com) | Higher-education response tool with question types designed around active learning. |
+| [BrewPage Poll](https://brewpage.app/templates/poll) | One-question poll page that a teacher copies, edits, and shares by link; students vote in the browser without an account, one vote per browser, and everyone sees the live totals. |
 
 ### Quiz and review games
 
